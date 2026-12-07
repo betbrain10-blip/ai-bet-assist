@@ -1,34 +1,19 @@
 {
-  "updated_at": "07/12 01:24",
+  "updated_at": "07/12 10:16",
   "value": [
     {
-      "league": "Serie A",
-      "home": "Venezia FC",
-      "away": "US Sassuolo Calcio",
-      "kickoff": "07/12 17:30",
+      "league": "Primeira Liga",
+      "home": "FC Alverca",
+      "away": "Moreirense FC",
+      "kickoff": "07/12 20:15",
       "markets": {
-        "over25": 0.67,
-        "corners95": 0.68,
-        "cards_home": 0.66,
-        "cards_away": 0.61,
-        "dnb_home": 0.59,
-        "xg": 3.14,
-        "expected_corners": 8.7
-      }
-    },
-    {
-      "league": "Serie A",
-      "home": "ACF Fiorentina",
-      "away": "Cagliari Calcio",
-      "kickoff": "07/12 19:45",
-      "markets": {
-        "over25": 0.71,
-        "corners95": 0.58,
-        "cards_home": 0.64,
-        "cards_away": 0.66,
-        "dnb_home": 0.6,
+        "over25": 0.7,
+        "corners95": 0.66,
+        "cards_home": 0.51,
+        "cards_away": 0.64,
+        "dnb_home": 0.66,
         "xg": 2.49,
-        "expected_corners": 11.8
+        "expected_corners": 9.4
       }
     }
   ],
@@ -39,13 +24,28 @@
       "away": "US Sassuolo Calcio",
       "kickoff": "07/12 17:30",
       "markets": {
-        "over25": 0.67,
-        "corners95": 0.68,
+        "over25": 0.56,
+        "corners95": 0.64,
+        "cards_home": 0.62,
+        "cards_away": 0.52,
+        "dnb_home": 0.56,
+        "xg": 3.09,
+        "expected_corners": 12.1
+      }
+    },
+    {
+      "league": "Serie A",
+      "home": "ACF Fiorentina",
+      "away": "Cagliari Calcio",
+      "kickoff": "07/12 19:45",
+      "markets": {
+        "over25": 0.58,
+        "corners95": 0.66,
         "cards_home": 0.66,
-        "cards_away": 0.61,
-        "dnb_home": 0.59,
-        "xg": 3.14,
-        "expected_corners": 8.7
+        "cards_away": 0.62,
+        "dnb_home": 0.57,
+        "xg": 2.86,
+        "expected_corners": 10.5
       }
     },
     {
@@ -54,13 +54,28 @@
       "away": "Málaga CF",
       "kickoff": "07/12 20:00",
       "markets": {
-        "over25": 0.58,
+        "over25": 0.57,
+        "corners95": 0.64,
+        "cards_home": 0.56,
+        "cards_away": 0.59,
+        "dnb_home": 0.65,
+        "xg": 2.33,
+        "expected_corners": 8.9
+      }
+    },
+    {
+      "league": "Primeira Liga",
+      "home": "FC Alverca",
+      "away": "Moreirense FC",
+      "kickoff": "07/12 20:15",
+      "markets": {
+        "over25": 0.7,
         "corners95": 0.66,
-        "cards_home": 0.53,
-        "cards_away": 0.6,
-        "dnb_home": 0.67,
-        "xg": 2.17,
-        "expected_corners": 11.9
+        "cards_home": 0.51,
+        "cards_away": 0.64,
+        "dnb_home": 0.66,
+        "xg": 2.49,
+        "expected_corners": 9.4
       }
     }
   ],
