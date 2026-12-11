@@ -1,6 +1,144 @@
 {
-  "updated_at": "10/12 10:37",
-  "value": [],
-  "corner": [],
-  "hot": []
+  "updated_at": "11/12 04:09",
+  "value": [
+    {
+      "league": "Bundesliga",
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "kickoff": "11/12 19:30",
+      "markets": {
+        "over25": 0.64,
+        "corners95": 0.67,
+        "cards_home": 0.63,
+        "cards_away": 0.65,
+        "dnb_home": 0.64,
+        "xg": 2.17,
+        "expected_corners": 8.7
+      }
+    },
+    {
+      "league": "Serie A",
+      "home": "Udinese Calcio",
+      "away": "Frosinone Calcio",
+      "kickoff": "11/12 19:45",
+      "markets": {
+        "over25": 0.67,
+        "corners95": 0.6,
+        "cards_home": 0.59,
+        "cards_away": 0.56,
+        "dnb_home": 0.67,
+        "xg": 2.81,
+        "expected_corners": 10.5
+      }
+    },
+    {
+      "league": "Primera Division",
+      "home": "Elche CF",
+      "away": "Sevilla FC",
+      "kickoff": "11/12 20:00",
+      "markets": {
+        "over25": 0.67,
+        "corners95": 0.7,
+        "cards_home": 0.59,
+        "cards_away": 0.59,
+        "dnb_home": 0.64,
+        "xg": 2.34,
+        "expected_corners": 9.6
+      }
+    }
+  ],
+  "corner": [
+    {
+      "league": "Bundesliga",
+      "home": "Hamburger SV",
+      "away": "FC Schalke 04",
+      "kickoff": "11/12 19:30",
+      "markets": {
+        "over25": 0.64,
+        "corners95": 0.67,
+        "cards_home": 0.63,
+        "cards_away": 0.65,
+        "dnb_home": 0.64,
+        "xg": 2.17,
+        "expected_corners": 8.7
+      }
+    },
+    {
+      "league": "Ligue 1",
+      "home": "AJ Auxerre",
+      "away": "Toulouse FC",
+      "kickoff": "11/12 19:45",
+      "markets": {
+        "over25": 0.56,
+        "corners95": 0.61,
+        "cards_home": 0.54,
+        "cards_away": 0.52,
+        "dnb_home": 0.66,
+        "xg": 2.31,
+        "expected_corners": 12.3
+      }
+    },
+    {
+      "league": "Primera Division",
+      "home": "Elche CF",
+      "away": "Sevilla FC",
+      "kickoff": "11/12 20:00",
+      "markets": {
+        "over25": 0.67,
+        "corners95": 0.7,
+        "cards_home": 0.59,
+        "cards_away": 0.59,
+        "dnb_home": 0.64,
+        "xg": 2.34,
+        "expected_corners": 9.6
+      }
+    },
+    {
+      "league": "Championship",
+      "home": "Bolton Wanderers FC",
+      "away": "Wrexham AFC",
+      "kickoff": "11/12 20:00",
+      "markets": {
+        "over25": 0.56,
+        "corners95": 0.68,
+        "cards_home": 0.62,
+        "cards_away": 0.55,
+        "dnb_home": 0.65,
+        "xg": 3.35,
+        "expected_corners": 11.3
+      }
+    },
+    {
+      "league": "Primeira Liga",
+      "home": "Académico de Viseu FC",
+      "away": "FC Arouca",
+      "kickoff": "11/12 20:15",
+      "markets": {
+        "over25": 0.56,
+        "corners95": 0.63,
+        "cards_home": 0.51,
+        "cards_away": 0.65,
+        "dnb_home": 0.73,
+        "xg": 2.47,
+        "expected_corners": 9.8
+      }
+    }
+  ],
+  "hot": [
+    {
+      "league": "Primeira Liga",
+      "home": "Académico de Viseu FC",
+      "away": "FC Arouca",
+      "kickoff": "11/12 20:15",
+      "markets": {
+        "over25": 0.56,
+        "corners95": 0.63,
+        "cards_home": 0.51,
+        "cards_away": 0.65,
+        "dnb_home": 0.73,
+        "xg": 2.47,
+        "expected_corners": 9.8
+      }
+    }
+  ]
 }
