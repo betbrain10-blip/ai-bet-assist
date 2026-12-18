@@ -1,6 +1,114 @@
 {
-  "updated_at": "17/12 23:45",
-  "value": [],
-  "corner": [],
-  "hot": []
+  "updated_at": "18/12 04:05",
+  "value": [
+    {
+      "league": "Eredivisie",
+      "home": "Telstar 1963",
+      "away": "Willem II Tilburg",
+      "kickoff": "18/12 19:00",
+      "markets": {
+        "over25": 0.69,
+        "corners95": 0.68,
+        "cards_home": 0.55,
+        "cards_away": 0.63,
+        "dnb_home": 0.66,
+        "xg": 2.44,
+        "expected_corners": 9.8
+      }
+    },
+    {
+      "league": "Championship",
+      "home": "West Bromwich Albion FC",
+      "away": "Sheffield United FC",
+      "kickoff": "18/12 20:00",
+      "markets": {
+        "over25": 0.63,
+        "corners95": 0.66,
+        "cards_home": 0.67,
+        "cards_away": 0.52,
+        "dnb_home": 0.59,
+        "xg": 2.7,
+        "expected_corners": 11.0
+      }
+    }
+  ],
+  "corner": [
+    {
+      "league": "Eredivisie",
+      "home": "Telstar 1963",
+      "away": "Willem II Tilburg",
+      "kickoff": "18/12 19:00",
+      "markets": {
+        "over25": 0.69,
+        "corners95": 0.68,
+        "cards_home": 0.55,
+        "cards_away": 0.63,
+        "dnb_home": 0.66,
+        "xg": 2.44,
+        "expected_corners": 9.8
+      }
+    },
+    {
+      "league": "Bundesliga",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "kickoff": "18/12 19:30",
+      "markets": {
+        "over25": 0.6,
+        "corners95": 0.66,
+        "cards_home": 0.59,
+        "cards_away": 0.51,
+        "dnb_home": 0.56,
+        "xg": 3.13,
+        "expected_corners": 12.1
+      }
+    },
+    {
+      "league": "Serie A",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "kickoff": "18/12 19:45",
+      "markets": {
+        "over25": 0.58,
+        "corners95": 0.66,
+        "cards_home": 0.51,
+        "cards_away": 0.55,
+        "dnb_home": 0.64,
+        "xg": 2.35,
+        "expected_corners": 9.5
+      }
+    },
+    {
+      "league": "Championship",
+      "home": "West Bromwich Albion FC",
+      "away": "Sheffield United FC",
+      "kickoff": "18/12 20:00",
+      "markets": {
+        "over25": 0.63,
+        "corners95": 0.66,
+        "cards_home": 0.67,
+        "cards_away": 0.52,
+        "dnb_home": 0.59,
+        "xg": 2.7,
+        "expected_corners": 11.0
+      }
+    }
+  ],
+  "hot": [
+    {
+      "league": "Serie A",
+      "home": "Frosinone Calcio",
+      "away": "SS Lazio",
+      "kickoff": "18/12 17:30",
+      "markets": {
+        "over25": 0.62,
+        "corners95": 0.6,
+        "cards_home": 0.67,
+        "cards_away": 0.56,
+        "dnb_home": 0.7,
+        "xg": 2.61,
+        "expected_corners": 10.0
+      }
+    }
+  ]
 }
