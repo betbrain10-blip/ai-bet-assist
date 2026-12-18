@@ -1,5 +1,5 @@
 {
-  "updated_at": "18/12 10:42",
+  "updated_at": "18/12 16:37",
   "value": [
     {
       "league": "Serie A",
@@ -7,13 +7,13 @@
       "away": "SS Lazio",
       "kickoff": "18/12 17:30",
       "markets": {
-        "over25": 0.72,
-        "corners95": 0.66,
-        "cards_home": 0.65,
-        "cards_away": 0.62,
-        "dnb_home": 0.61,
-        "xg": 2.39,
-        "expected_corners": 11.3
+        "over25": 0.65,
+        "corners95": 0.57,
+        "cards_home": 0.68,
+        "cards_away": 0.52,
+        "dnb_home": 0.62,
+        "xg": 2.31,
+        "expected_corners": 12.1
       }
     },
     {
@@ -22,60 +22,45 @@
       "away": "Willem II Tilburg",
       "kickoff": "18/12 19:00",
       "markets": {
-        "over25": 0.64,
-        "corners95": 0.55,
-        "cards_home": 0.67,
-        "cards_away": 0.51,
-        "dnb_home": 0.65,
-        "xg": 2.91,
-        "expected_corners": 12.7
-      }
-    },
-    {
-      "league": "Serie A",
-      "home": "US Lecce",
-      "away": "FC Internazionale Milano",
-      "kickoff": "18/12 19:45",
-      "markets": {
-        "over25": 0.64,
+        "over25": 0.7,
         "corners95": 0.63,
-        "cards_home": 0.52,
-        "cards_away": 0.6,
-        "dnb_home": 0.64,
-        "xg": 2.86,
-        "expected_corners": 11.3
+        "cards_home": 0.67,
+        "cards_away": 0.54,
+        "dnb_home": 0.67,
+        "xg": 2.1,
+        "expected_corners": 9.8
       }
     },
     {
-      "league": "Championship",
-      "home": "West Bromwich Albion FC",
-      "away": "Sheffield United FC",
-      "kickoff": "18/12 20:00",
+      "league": "Bundesliga",
+      "home": "FC Bayern München",
+      "away": "SV Werder Bremen",
+      "kickoff": "18/12 19:30",
       "markets": {
-        "over25": 0.71,
-        "corners95": 0.68,
-        "cards_home": 0.56,
-        "cards_away": 0.66,
-        "dnb_home": 0.67,
-        "xg": 3.04,
-        "expected_corners": 9.8
+        "over25": 0.72,
+        "corners95": 0.57,
+        "cards_home": 0.51,
+        "cards_away": 0.56,
+        "dnb_home": 0.61,
+        "xg": 3.0,
+        "expected_corners": 9.9
       }
     }
   ],
   "corner": [
     {
-      "league": "Serie A",
-      "home": "Frosinone Calcio",
-      "away": "SS Lazio",
-      "kickoff": "18/12 17:30",
+      "league": "Eredivisie",
+      "home": "Telstar 1963",
+      "away": "Willem II Tilburg",
+      "kickoff": "18/12 19:00",
       "markets": {
-        "over25": 0.72,
-        "corners95": 0.66,
-        "cards_home": 0.65,
-        "cards_away": 0.62,
-        "dnb_home": 0.61,
-        "xg": 2.39,
-        "expected_corners": 11.3
+        "over25": 0.7,
+        "corners95": 0.63,
+        "cards_home": 0.67,
+        "cards_away": 0.54,
+        "dnb_home": 0.67,
+        "xg": 2.1,
+        "expected_corners": 9.8
       }
     },
     {
@@ -84,30 +69,31 @@
       "away": "FC Internazionale Milano",
       "kickoff": "18/12 19:45",
       "markets": {
-        "over25": 0.64,
-        "corners95": 0.63,
-        "cards_home": 0.52,
-        "cards_away": 0.6,
-        "dnb_home": 0.64,
-        "xg": 2.86,
-        "expected_corners": 11.3
-      }
-    },
-    {
-      "league": "Championship",
-      "home": "West Bromwich Albion FC",
-      "away": "Sheffield United FC",
-      "kickoff": "18/12 20:00",
-      "markets": {
-        "over25": 0.71,
+        "over25": 0.57,
         "corners95": 0.68,
-        "cards_home": 0.56,
-        "cards_away": 0.66,
-        "dnb_home": 0.67,
-        "xg": 3.04,
-        "expected_corners": 9.8
+        "cards_home": 0.62,
+        "cards_away": 0.65,
+        "dnb_home": 0.72,
+        "xg": 2.35,
+        "expected_corners": 11.1
       }
     }
   ],
-  "hot": []
+  "hot": [
+    {
+      "league": "Serie A",
+      "home": "US Lecce",
+      "away": "FC Internazionale Milano",
+      "kickoff": "18/12 19:45",
+      "markets": {
+        "over25": 0.57,
+        "corners95": 0.68,
+        "cards_home": 0.62,
+        "cards_away": 0.65,
+        "dnb_home": 0.72,
+        "xg": 2.35,
+        "expected_corners": 11.1
+      }
+    }
+  ]
 }
