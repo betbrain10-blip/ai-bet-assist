@@ -1,6 +1,22 @@
 {
-  "updated_at": "22/12 00:56",
-  "value": [],
+  "updated_at": "22/12 07:22",
+  "value": [
+    {
+      "league": "Primeira Liga",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "kickoff": "22/12 18:45",
+      "markets": {
+        "over25": 0.65,
+        "corners95": 0.69,
+        "cards_home": 0.55,
+        "cards_away": 0.62,
+        "dnb_home": 0.73,
+        "xg": 2.78,
+        "expected_corners": 8.5
+      }
+    }
+  ],
   "corner": [
     {
       "league": "Primeira Liga",
@@ -8,17 +24,15 @@
       "away": "Académico de Viseu FC",
       "kickoff": "22/12 18:45",
       "markets": {
-        "over25": 0.61,
-        "corners95": 0.68,
-        "cards_home": 0.63,
-        "cards_away": 0.52,
-        "dnb_home": 0.65,
-        "xg": 3.21,
-        "expected_corners": 10.6
+        "over25": 0.65,
+        "corners95": 0.69,
+        "cards_home": 0.55,
+        "cards_away": 0.62,
+        "dnb_home": 0.73,
+        "xg": 2.78,
+        "expected_corners": 8.5
       }
-    }
-  ],
-  "hot": [
+    },
     {
       "league": "Primeira Liga",
       "home": "Sporting Clube de Portugal",
@@ -26,12 +40,44 @@
       "kickoff": "22/12 20:45",
       "markets": {
         "over25": 0.61,
-        "corners95": 0.59,
-        "cards_home": 0.61,
-        "cards_away": 0.58,
-        "dnb_home": 0.74,
-        "xg": 2.11,
-        "expected_corners": 12.8
+        "corners95": 0.63,
+        "cards_home": 0.6,
+        "cards_away": 0.54,
+        "dnb_home": 0.72,
+        "xg": 2.31,
+        "expected_corners": 12.7
+      }
+    }
+  ],
+  "hot": [
+    {
+      "league": "Primeira Liga",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "kickoff": "22/12 18:45",
+      "markets": {
+        "over25": 0.65,
+        "corners95": 0.69,
+        "cards_home": 0.55,
+        "cards_away": 0.62,
+        "dnb_home": 0.73,
+        "xg": 2.78,
+        "expected_corners": 8.5
+      }
+    },
+    {
+      "league": "Primeira Liga",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "kickoff": "22/12 20:45",
+      "markets": {
+        "over25": 0.61,
+        "corners95": 0.63,
+        "cards_home": 0.6,
+        "cards_away": 0.54,
+        "dnb_home": 0.72,
+        "xg": 2.31,
+        "expected_corners": 12.7
       }
     }
   ]
