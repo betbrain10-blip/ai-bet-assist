@@ -1,128 +1,37 @@
 {
-  "updated_at": "21/12 18:06",
-  "value": [
-    {
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "kickoff": "21/12 20:00",
-      "markets": {
-        "over25": 0.69,
-        "corners95": 0.7,
-        "cards_home": 0.61,
-        "cards_away": 0.51,
-        "dnb_home": 0.65,
-        "xg": 2.15,
-        "expected_corners": 12.0
-      }
-    },
-    {
-      "league": "Primera Division",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompié",
-      "kickoff": "21/12 20:00",
-      "markets": {
-        "over25": 0.69,
-        "corners95": 0.66,
-        "cards_home": 0.52,
-        "cards_away": 0.56,
-        "dnb_home": 0.66,
-        "xg": 2.97,
-        "expected_corners": 12.3
-      }
-    },
-    {
-      "league": "Primeira Liga",
-      "home": "FC Famalicão",
-      "away": "FC Porto",
-      "kickoff": "21/12 20:45",
-      "markets": {
-        "over25": 0.67,
-        "corners95": 0.56,
-        "cards_home": 0.6,
-        "cards_away": 0.52,
-        "dnb_home": 0.7,
-        "xg": 2.99,
-        "expected_corners": 12.2
-      }
-    }
-  ],
+  "updated_at": "22/12 00:56",
+  "value": [],
   "corner": [
     {
       "league": "Primeira Liga",
-      "home": "Rio Ave FC",
-      "away": "Sport Lisboa e Benfica",
-      "kickoff": "21/12 18:45",
+      "home": "Sporting Clube de Braga",
+      "away": "Académico de Viseu FC",
+      "kickoff": "22/12 18:45",
       "markets": {
-        "over25": 0.57,
-        "corners95": 0.7,
-        "cards_home": 0.55,
-        "cards_away": 0.68,
-        "dnb_home": 0.74,
-        "xg": 2.83,
-        "expected_corners": 12.0
-      }
-    },
-    {
-      "league": "Premier League",
-      "home": "Chelsea FC",
-      "away": "Aston Villa FC",
-      "kickoff": "21/12 20:00",
-      "markets": {
-        "over25": 0.69,
-        "corners95": 0.7,
-        "cards_home": 0.61,
-        "cards_away": 0.51,
+        "over25": 0.61,
+        "corners95": 0.68,
+        "cards_home": 0.63,
+        "cards_away": 0.52,
         "dnb_home": 0.65,
-        "xg": 2.15,
-        "expected_corners": 12.0
-      }
-    },
-    {
-      "league": "Primera Division",
-      "home": "Athletic Club",
-      "away": "Real Betis Balompié",
-      "kickoff": "21/12 20:00",
-      "markets": {
-        "over25": 0.69,
-        "corners95": 0.66,
-        "cards_home": 0.52,
-        "cards_away": 0.56,
-        "dnb_home": 0.66,
-        "xg": 2.97,
-        "expected_corners": 12.3
+        "xg": 3.21,
+        "expected_corners": 10.6
       }
     }
   ],
   "hot": [
     {
       "league": "Primeira Liga",
-      "home": "Rio Ave FC",
-      "away": "Sport Lisboa e Benfica",
-      "kickoff": "21/12 18:45",
+      "home": "Sporting Clube de Portugal",
+      "away": "GD Estoril Praia",
+      "kickoff": "22/12 20:45",
       "markets": {
-        "over25": 0.57,
-        "corners95": 0.7,
-        "cards_home": 0.55,
-        "cards_away": 0.68,
+        "over25": 0.61,
+        "corners95": 0.59,
+        "cards_home": 0.61,
+        "cards_away": 0.58,
         "dnb_home": 0.74,
-        "xg": 2.83,
-        "expected_corners": 12.0
-      }
-    },
-    {
-      "league": "Primeira Liga",
-      "home": "FC Famalicão",
-      "away": "FC Porto",
-      "kickoff": "21/12 20:45",
-      "markets": {
-        "over25": 0.67,
-        "corners95": 0.56,
-        "cards_home": 0.6,
-        "cards_away": 0.52,
-        "dnb_home": 0.7,
-        "xg": 2.99,
-        "expected_corners": 12.2
+        "xg": 2.11,
+        "expected_corners": 12.8
       }
     }
   ]
