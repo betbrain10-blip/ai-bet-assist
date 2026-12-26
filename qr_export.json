@@ -1,38 +1,6 @@
 {
-  "updated_at": "26/12 19:16",
-  "value": [
-    {
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Manchester City FC",
-      "kickoff": "26/12 20:00",
-      "markets": {
-        "over25": 0.63,
-        "corners95": 0.68,
-        "cards_home": 0.6,
-        "cards_away": 0.53,
-        "dnb_home": 0.68,
-        "xg": 2.4,
-        "expected_corners": 8.7
-      }
-    }
-  ],
-  "corner": [
-    {
-      "league": "Premier League",
-      "home": "Newcastle United FC",
-      "away": "Manchester City FC",
-      "kickoff": "26/12 20:00",
-      "markets": {
-        "over25": 0.63,
-        "corners95": 0.68,
-        "cards_home": 0.6,
-        "cards_away": 0.53,
-        "dnb_home": 0.68,
-        "xg": 2.4,
-        "expected_corners": 8.7
-      }
-    }
-  ],
+  "updated_at": "26/12 22:55",
+  "value": [],
+  "corner": [],
   "hot": []
 }
