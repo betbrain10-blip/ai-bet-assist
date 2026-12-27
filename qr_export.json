@@ -1,6 +1,68 @@
 {
-  "updated_at": "26/12 22:55",
-  "value": [],
-  "corner": [],
+  "updated_at": "27/12 02:18",
+  "value": [
+    {
+      "league": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "kickoff": "27/12 14:00",
+      "markets": {
+        "over25": 0.71,
+        "corners95": 0.66,
+        "cards_home": 0.67,
+        "cards_away": 0.67,
+        "dnb_home": 0.65,
+        "xg": 2.32,
+        "expected_corners": 9.1
+      }
+    },
+    {
+      "league": "Premier League",
+      "home": "Crystal Palace FC",
+      "away": "Arsenal FC",
+      "kickoff": "27/12 19:00",
+      "markets": {
+        "over25": 0.67,
+        "corners95": 0.58,
+        "cards_home": 0.58,
+        "cards_away": 0.58,
+        "dnb_home": 0.64,
+        "xg": 2.17,
+        "expected_corners": 10.6
+      }
+    }
+  ],
+  "corner": [
+    {
+      "league": "Premier League",
+      "home": "Coventry City FC",
+      "away": "Chelsea FC",
+      "kickoff": "27/12 14:00",
+      "markets": {
+        "over25": 0.71,
+        "corners95": 0.66,
+        "cards_home": 0.67,
+        "cards_away": 0.67,
+        "dnb_home": 0.65,
+        "xg": 2.32,
+        "expected_corners": 9.1
+      }
+    },
+    {
+      "league": "Premier League",
+      "home": "Manchester United FC",
+      "away": "Nottingham Forest FC",
+      "kickoff": "27/12 16:30",
+      "markets": {
+        "over25": 0.56,
+        "corners95": 0.68,
+        "cards_home": 0.52,
+        "cards_away": 0.53,
+        "dnb_home": 0.55,
+        "xg": 3.19,
+        "expected_corners": 10.2
+      }
+    }
+  ],
   "hot": []
 }
